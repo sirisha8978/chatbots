@@ -1,0 +1,33 @@
+<script>
+  var vapiInstance = null;
+  const assistant = "9659117b-aba9-4c58-aaa1-c41a38bae81c"; 
+  const apiKey = "9fcd298a-ffb4-4b53-8ee6-ec0a37a7cf95"; 
+
+  // Fixed bot configuration
+  const buttonConfig = {
+    openOnLoad: true,           
+    hideDefaultLauncher: true,   
+    position: "bottom-right",    
+    theme: {
+      color: "#007bff",          
+    }
+  };
+
+  (function (d, t) {
+    var g = document.createElement(t),
+      s = d.getElementsByTagName(t)[0];
+    g.src =
+      "https://cdn.jsdelivr.net/gh/VapiAI/html-script-tag@latest/dist/assets/index.js";
+    g.defer = true;
+    g.async = true;
+    s.parentNode.insertBefore(g, s);
+
+    g.onload = function () {
+      vapiInstance = window.vapiSDK.run({
+        apiKey: apiKey,
+        assistant: assistant,
+        config: buttonConfig,
+      });
+    };
+  })(document, "script");
+</script>

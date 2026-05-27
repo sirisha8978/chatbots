@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <div id="cd-widget"></div>
+<script>
+  (function() {
+      if (window.chatWidgetScriptLoaded) return;
+      window.ChatWidgetConfig = {
+        projectId: "agent_0e807deac3ecdb252b347fe727", 
+      };
+
+      var chatWidgetScript = document.createElement("script");
+      chatWidgetScript.type = 'text/javascript';
+      chatWidgetScript.src = "https://storage.googleapis.com/cdwidget/dist/assets/js/main.js";
+      document.body.appendChild(chatWidgetScript);
+
+      window.chatWidgetScriptLoaded = true;
+  })();
+</script>
+
+</body>
+</html>
